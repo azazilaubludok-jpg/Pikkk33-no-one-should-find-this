@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/walker.gd" id="1_walker"]
+[ext_resource type="Script" path="res://scripts/fuel.gd" id="2_fuel"]
+
+[node name="Walker" type="Node3D"]
+script = ExtResource("1_walker")
+
+[node name="Body" type="Node3D" parent="."]
+
+[node name="ModuleMount" type="Marker3D" parent="Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 2.4)
+
+[node name="Legs" type="Node3D" parent="."]
+
+[node name="Fuel" type="Node" parent="."]
+script = ExtResource("2_fuel")

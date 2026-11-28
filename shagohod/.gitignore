@@ -1,0 +1,10 @@
+# Кэш редактора Godot 4
+.godot/
+
+# Результаты экспорта
+build/*
+!build/.gdignore
+
+# Мусор ОС
+.DS_Store
+Thumbs.db
